@@ -7,9 +7,3 @@ The top display is a 320x240 ILI9341 ([product page](https://www.aliexpress.com/
 jpg images must be baseline (not progressive). On Ubuntu I use `jpegtran in.jpg > out.jpg` to convert progressive to baseline.
 
 Use ImageMagick to scale images: `convert dragon.gif -resize 64x64 resize_dragon.gif`
-
- Add a custom footer
- Pages 2
-this is a sidebar
-
-Clone this wiki locally
